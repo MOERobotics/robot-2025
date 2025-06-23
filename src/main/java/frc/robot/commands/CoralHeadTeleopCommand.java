@@ -31,7 +31,7 @@ public class CoralHeadTeleopCommand extends Command {
     @Override
     public void initialize() {
         SmartDashboard.putBoolean("DROP",false);
-        joystick.setRumble(GenericHID.RumbleType.kBothRumble,0);
+     //   joystick.setRumble(GenericHID.RumbleType.kBothRumble,0);
     }
 
 
@@ -71,16 +71,16 @@ public class CoralHeadTeleopCommand extends Command {
         coralCollector.setCoralVelocity(coralWheelLVelocity, coralWheelRVelocity);
 //        boolean reefLockedOn = coralCollector.inFrontReef() && elevator.getHeight().gt(LEVEL1.measure);
 //        SmartDashboard.putBoolean("DROP", reefLockedOn);
-        joystick.setRumble(GenericHID.RumbleType.kBothRumble, 0);
+      //  joystick.setRumble(GenericHID.RumbleType.kBothRumble, 0);
         if (elevator.getHeight().gt(LEVEL1.measure)) {
             if (coralCollector.getLeftLidar()){
-                joystick.setRumble(GenericHID.RumbleType.kLeftRumble,0.5);
+              //  joystick.setRumble(GenericHID.RumbleType.kLeftRumble,0.5);
                 elevator.setLEDPattern(LEDPattern.solid(Color.kBlue));
             }else if (coralCollector.getRightLidar()) {
-                joystick.setRumble(GenericHID.RumbleType.kRightRumble,0.5);
+               // joystick.setRumble(GenericHID.RumbleType.kRightRumble,0.5);
                 elevator.setLEDPattern(LEDPattern.solid(Color.kRed));
             }else if(coralCollector.getCenterLidar()){
-                joystick.setRumble(GenericHID.RumbleType.kBothRumble, 1);
+             //   joystick.setRumble(GenericHID.RumbleType.kBothRumble, 1);
                 elevator.setLEDPattern(LEDPattern.solid(Color.kWhite));
                 SmartDashboard.putBoolean("DROP", true);
             }
@@ -92,7 +92,7 @@ public class CoralHeadTeleopCommand extends Command {
 
     @Override
     public void end(boolean interrupted) {
-        joystick.setRumble(GenericHID.RumbleType.kBothRumble, 0);
+     //   joystick.setRumble(GenericHID.RumbleType.kBothRumble, 0);
         SmartDashboard.putBoolean("DROP", false);
     }
 }
