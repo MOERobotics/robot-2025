@@ -3,14 +3,16 @@
   "robotLength": 0.889,
   "holonomicMode": true,
   "pathFolders": [
-    "Coral Station to Reef",
-    "Reef to Coral Station",
-    "Start1",
-    "Start2",
-    "Start3",
-    "Start4 ",
+    "Test Paths",
     "Start5",
-    "Test Paths"
+    "Start4 ",
+    "Start3",
+    "Start2",
+    "Start1",
+    "Reef to Coral Station",
+    "New New Folder",
+    "New Folder",
+    "Coral Station to Reef"
   ],
   "autoFolders": [
     "TestAutos"
